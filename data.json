@@ -1,0 +1,49 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "salt": "somesalt",
+      "passwordHash": "0e0c5b4eff984f3836d0ded086a2088325d1b2fd603afa4fd332a4a719c3f4a9",
+      "role": "admin",
+      "points": {}
+    },
+    {
+      "id": 2,
+      "username": "olly",
+      "salt": "5e2ce2fcd14e743831b245435485419f",
+      "passwordHash": "8cb50edc61bd00af7506dde5a0da6caaea8d8b926536b1263aaa38cc029170d4",
+      "role": "user",
+      "points": {
+        "1": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "name": "SummerSlam",
+      "date": "2025-08-20",
+      "matches": [
+        {
+          "id": 1,
+          "title": "Championship Match",
+          "participants": [
+            "John",
+            "Doe"
+          ],
+          "result": "John"
+        }
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "id": 1,
+      "eventId": 1,
+      "matchId": 1,
+      "userId": 2,
+      "prediction": "John"
+    }
+  ]
+}
